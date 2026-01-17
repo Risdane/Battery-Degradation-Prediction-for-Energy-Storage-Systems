@@ -1,0 +1,17 @@
+# Core data handling
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Machine Learning
+scikit-learn>=1.2
+
+# Notebook environment
+jupyter
+
+# Scientific computing / battery data
+h5py>=3.8
